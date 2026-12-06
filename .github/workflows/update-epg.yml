@@ -1,0 +1,38 @@
+YAML
+name: Update TVS EPG
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate TVS XMLTV
+        run: python generate_tvs_epg.py
+
+      - name: Commit and push tvs_epg.xml
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add tvs_epg.xml
+          if ! git diff --staged --quiet; then
+            git commit -m "Update tvs_epg.xml"
+            git push
+          fi
