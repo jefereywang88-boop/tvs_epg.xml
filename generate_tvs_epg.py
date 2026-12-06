@@ -8,11 +8,10 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 import requests
 
-# Update CHANNEL_ID and CHANNEL_NAME to match what Tvlok searches/shows
-CHANNEL_ID = "TVS"
-CHANNEL_NAME = "TVS"
+CHANNEL_ID = "The GBA Satellite TV"
+CHANNEL_NAME = "The GBA Satellite TV"
 SOURCE_URL = "https://www.ontvtonight.com/ca/guide/listings/channel/69029782/tvs-guangdong.html"
-TZ = ZoneInfo("America/Vancouver")
+TZ = ZoneInfo("America/Denver")
 REQUEST_DELAY_SEC = 1.0
 OUTPUT_FILE = "tvs_epg.xml"
 
@@ -135,7 +134,7 @@ def build_xmltv(slots: list[tuple[datetime, datetime, str]]) -> ET.ElementTree:
     tv = ET.Element(
         "tv",
         {
-            "generator-info-name": "TVS-Standalone-EPG",
+            "generator-info-name": "GBA-Satellite-TV-EPG",
             "source-info-url": SOURCE_URL,
         },
     )
@@ -166,7 +165,7 @@ def main():
         slots = fetch_tvs_slots(session)
 
     if not slots:
-        raise RuntimeError("No schedule rows parsed for TVS.")
+        raise RuntimeError("No schedule rows parsed for The GBA Satellite TV.")
 
     tree = build_xmltv(slots)
     ET.indent(tree, space="  ")
