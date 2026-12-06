@@ -8,8 +8,8 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 import requests
 
-CHANNEL_ID = "The GBA Satellite TV"
-CHANNEL_NAME = "The GBA Satellite TV"
+CHANNEL_ID = "GBA TV"
+CHANNEL_NAME = "GBA TV"
 SOURCE_URL = "https://www.ontvtonight.com/ca/guide/listings/channel/69029782/tvs-guangdong.html"
 TZ = ZoneInfo("America/Denver")
 REQUEST_DELAY_SEC = 1.0
