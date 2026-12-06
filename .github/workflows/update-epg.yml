@@ -1,5 +1,4 @@
-YAML
-name: Update TVS EPG
+name: Update GBA Satellite TV EPG
 
 on:
   schedule:
@@ -24,7 +23,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Generate TVS XMLTV
+      - name: Generate XMLTV
         run: python generate_tvs_epg.py
 
       - name: Commit and push tvs_epg.xml
