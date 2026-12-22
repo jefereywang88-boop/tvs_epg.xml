@@ -3,72 +3,6 @@
   <channel id="GBA TV">
     <display-name>GBA TV</display-name>
   </channel>
-  <programme start="20261221000000" stop="20261221010000" channel="GBA TV">
-    <title lang="en">Canton Opera</title>
-  </programme>
-  <programme start="20261221010000" stop="20261221020000" channel="GBA TV">
-    <title lang="en">Search Delicious Food City Search</title>
-  </programme>
-  <programme start="20261221020000" stop="20261221025500" channel="GBA TV">
-    <title lang="en">GBA New</title>
-  </programme>
-  <programme start="20261221025500" stop="20261221060000" channel="GBA TV">
-    <title lang="en">Canton Opera</title>
-  </programme>
-  <programme start="20261221060000" stop="20261221070000" channel="GBA TV">
-    <title lang="en">Canton Opera</title>
-  </programme>
-  <programme start="20261221070000" stop="20261221070500" channel="GBA TV">
-    <title lang="en">National Anthem</title>
-  </programme>
-  <programme start="20261221070500" stop="20261221080000" channel="GBA TV">
-    <title lang="en">Search Delicious Food</title>
-  </programme>
-  <programme start="20261221080000" stop="20261221084500" channel="GBA TV">
-    <title lang="en">City Search</title>
-  </programme>
-  <programme start="20261221084500" stop="20261221112000" channel="GBA TV">
-    <title lang="en">The House of 72 Tenants</title>
-  </programme>
-  <programme start="20261221112000" stop="20261221114000" channel="GBA TV">
-    <title lang="en">Search Delicious Food</title>
-  </programme>
-  <programme start="20261221114000" stop="20261221150500" channel="GBA TV">
-    <title lang="en">The House of 72 Tenants</title>
-  </programme>
-  <programme start="20261221150500" stop="20261221155000" channel="GBA TV">
-    <title lang="en">City Search</title>
-  </programme>
-  <programme start="20261221155000" stop="20261221160000" channel="GBA TV">
-    <title lang="en">Stratagem 5u</title>
-  </programme>
-  <programme start="20261221160000" stop="20261221183000" channel="GBA TV">
-    <title lang="en">The House of 72 Tenants</title>
-  </programme>
-  <programme start="20261221183000" stop="20261221184000" channel="GBA TV">
-    <title lang="en">Urban Laugh Maker</title>
-  </programme>
-  <programme start="20261221184000" stop="20261221193000" channel="GBA TV">
-    <title lang="en">City Search</title>
-  </programme>
-  <programme start="20261221193000" stop="20261221200000" channel="GBA TV">
-    <title lang="en">Search Delicious Food</title>
-  </programme>
-  <programme start="20261221200000" stop="20261221210000" channel="GBA TV">
-    <title lang="en">GBA New</title>
-  </programme>
-  <programme start="20261221210000" stop="20261221220000" channel="GBA TV">
-    <title lang="en">The House of 72 Tenants</title>
-  </programme>
-  <programme start="20261221220000" stop="20261221222500" channel="GBA TV">
-    <title lang="en">Record China</title>
-  </programme>
-  <programme start="20261221222500" stop="20261221233500" channel="GBA TV">
-    <title lang="en">Canton Opera</title>
-  </programme>
-  <programme start="20261221233500" stop="20261222000500" channel="GBA TV">
-    <title lang="en">Trendy Journey</title>
-  </programme>
   <programme start="20261222000000" stop="20261222010000" channel="GBA TV">
     <title lang="en">Canton Opera</title>
   </programme>
@@ -457,6 +391,72 @@
     <title lang="en">Living Healthily</title>
   </programme>
   <programme start="20261227232500" stop="20261227235500" channel="GBA TV">
+    <title lang="en">Trendy Journey</title>
+  </programme>
+  <programme start="20261228000000" stop="20261228010000" channel="GBA TV">
+    <title lang="en">Canton Opera</title>
+  </programme>
+  <programme start="20261228010000" stop="20261228020000" channel="GBA TV">
+    <title lang="en">Search Delicious Food City Search</title>
+  </programme>
+  <programme start="20261228020000" stop="20261228025500" channel="GBA TV">
+    <title lang="en">GBA New</title>
+  </programme>
+  <programme start="20261228025500" stop="20261228060000" channel="GBA TV">
+    <title lang="en">Canton Opera</title>
+  </programme>
+  <programme start="20261228060000" stop="20261228070000" channel="GBA TV">
+    <title lang="en">Canton Opera</title>
+  </programme>
+  <programme start="20261228070000" stop="20261228070500" channel="GBA TV">
+    <title lang="en">National Anthem</title>
+  </programme>
+  <programme start="20261228070500" stop="20261228080000" channel="GBA TV">
+    <title lang="en">Search Delicious Food</title>
+  </programme>
+  <programme start="20261228080000" stop="20261228084500" channel="GBA TV">
+    <title lang="en">City Search</title>
+  </programme>
+  <programme start="20261228084500" stop="20261228112000" channel="GBA TV">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261228112000" stop="20261228114000" channel="GBA TV">
+    <title lang="en">Search Delicious Food</title>
+  </programme>
+  <programme start="20261228114000" stop="20261228150500" channel="GBA TV">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261228150500" stop="20261228155000" channel="GBA TV">
+    <title lang="en">City Search</title>
+  </programme>
+  <programme start="20261228155000" stop="20261228160000" channel="GBA TV">
+    <title lang="en">Stratagem 5u</title>
+  </programme>
+  <programme start="20261228160000" stop="20261228183000" channel="GBA TV">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261228183000" stop="20261228184000" channel="GBA TV">
+    <title lang="en">Urban Laugh Maker</title>
+  </programme>
+  <programme start="20261228184000" stop="20261228193000" channel="GBA TV">
+    <title lang="en">City Search</title>
+  </programme>
+  <programme start="20261228193000" stop="20261228200000" channel="GBA TV">
+    <title lang="en">Search Delicious Food</title>
+  </programme>
+  <programme start="20261228200000" stop="20261228210000" channel="GBA TV">
+    <title lang="en">GBA New</title>
+  </programme>
+  <programme start="20261228210000" stop="20261228220000" channel="GBA TV">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261228220000" stop="20261228222500" channel="GBA TV">
+    <title lang="en">Record China</title>
+  </programme>
+  <programme start="20261228222500" stop="20261228233500" channel="GBA TV">
+    <title lang="en">Canton Opera</title>
+  </programme>
+  <programme start="20261228233500" stop="20261229000500" channel="GBA TV">
     <title lang="en">Trendy Journey</title>
   </programme>
 </tv>
