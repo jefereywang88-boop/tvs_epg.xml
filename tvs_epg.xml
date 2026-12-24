@@ -60,10 +60,7 @@
   <programme start="20261223210000" stop="20261223220000" channel="GBA TV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261223220000" stop="20261223222500" channel="GBA TV">
-    <title lang="en">Record China</title>
-  </programme>
-  <programme start="20261223222500" stop="20261223233500" channel="GBA TV">
+  <programme start="20261223220000" stop="20261223233500" channel="GBA TV">
     <title lang="en">Canton Opera</title>
   </programme>
   <programme start="20261223233500" stop="20261224000500" channel="GBA TV">
