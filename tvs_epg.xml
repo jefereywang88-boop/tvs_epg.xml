@@ -57,11 +57,14 @@
   <programme start="20261225200000" stop="20261225210000" channel="GBA TV">
     <title lang="en">GBA New</title>
   </programme>
-  <programme start="20261225210000" stop="20261225220000" channel="GBA TV">
+  <programme start="20261225210000" stop="20261225213000" channel="GBA TV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261225220000" stop="20261225233500" channel="GBA TV">
-    <title lang="en">Canton Opera</title>
+  <programme start="20261225213000" stop="20261225222500" channel="GBA TV">
+    <title lang="en">Record China</title>
+  </programme>
+  <programme start="20261225222500" stop="20261225233500" channel="GBA TV">
+    <title lang="en">Living Healthily</title>
   </programme>
   <programme start="20261225233500" stop="20261226000500" channel="GBA TV">
     <title lang="en">Trendy Journey</title>
