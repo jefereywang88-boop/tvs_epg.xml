@@ -60,13 +60,13 @@
   <programme start="20261226210000" stop="20261226213000" channel="GBA TV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261226213000" stop="20261226222500" channel="GBA TV">
+  <programme start="20261226213000" stop="20261226220000" channel="GBA TV">
     <title lang="en">Record China</title>
   </programme>
-  <programme start="20261226222500" stop="20261226233500" channel="GBA TV">
+  <programme start="20261226220000" stop="20261226232500" channel="GBA TV">
     <title lang="en">Living Healthily</title>
   </programme>
-  <programme start="20261226233500" stop="20261227000500" channel="GBA TV">
+  <programme start="20261226232500" stop="20261226235500" channel="GBA TV">
     <title lang="en">Trendy Journey</title>
   </programme>
   <programme start="20261227000000" stop="20261227010000" channel="GBA TV">
